@@ -7,3 +7,4 @@ package/
 .env
 
 run.n
+bin

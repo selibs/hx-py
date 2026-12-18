@@ -1,7 +1,5 @@
 package;
 
-class Main {
-    public static function main() {
-        
-    }
+function main() {
+	var a:substance_painter.Layerstack.FillLayerNode;
 }
